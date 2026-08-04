@@ -29,7 +29,7 @@ I use it on every single one of my Java projects relentlessly.
 * Platform: Cross-platform (X11, Wayland and Linux TTY)
 
 Aya is a CLI program for taking screenshots on X11, Wayland and Linux TTY framebuffer.
-Simple, fast, convenient and versatile. By making use of FFMpeg, Aya supports multiple image formats such as PNG, JPG, AVIF and more.
+Simple, fast, convenient and versatile. By making use of FFmpeg, Aya supports multiple image formats such as PNG, JPG, AVIF and more.
 
 ## [Parasol](https://github.com/spacebanana420/parasol)
 * Type: file manager
