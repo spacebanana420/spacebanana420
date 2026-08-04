@@ -59,6 +59,15 @@ These theme files are plain text files with hexadecimal codes inside, GPaint can
 
 Blankcrop is a niche tool that can auto-crop images that have unnecessary extra transparent space as well as convert sprites into different colour schemes, according to a specific colour scheme text file.
 
+## [Slender: Insanity](https://github.com/spacebanana420/slender-insanity)
+* Type: videogame
+* Interface: graphical
+* Language: C#
+* Platform: Linux, Windows, MacOS
+
+"Slender: Insanity" is my videogame made on the Unity engine.
+It's a Slenderman scary/horror game that was originally made in 2016 and released in 2017 and I re-made it almost entirely from scratch (and programmed from scratch) by late 2025.
+
 # Other Projects
 
 ## [FFscala](https://github.com/spacebanana420/ffscala)
