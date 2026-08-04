@@ -6,6 +6,7 @@ I treat my GitHub account as my main account, you can find pretty much everythin
 ## Links
 * [**About Me**](md/about.md)
 * [**Artworks Gallery**](https://github.com/spacebanana420/image-gallery/blob/main/README.md)
+* [**Software Projects**](md/projects.md)
 * [**Written works and guides**](https://github.com/spacebanana420/texts/blob/main/README.md)
 
 <img src="img/Yukaridromeda_quarter.webp" width="150" />
