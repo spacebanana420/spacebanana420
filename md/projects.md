@@ -1,8 +1,6 @@
-# Software Projects
+# Main Projects
 
 Below is a list of my software projects with most attention and time invested or the ones I use the most myself.
-
-# Main Projects
 
 ## [Nitori](https://github.com/spacebanana420/nitori)
 * Type: system administration
@@ -51,14 +49,6 @@ Parasol also has a shell mode with a very basic syntax.
 GPaint is a command-line tool for colour-grading themes for Geany and Xfce terminal.
 These theme files are plain text files with hexadecimal codes inside, GPaint can parse them and modify the hex values to adjust brightness, contrast, saturation, temperature and invert colours.
 
-## [Blankcrop](https://github.com/spacebanana420/blankcrop)
-* Type: portrait/sprite automation
-* Interface: CLI
-* Language: Java
-* Platform: Any
-
-Blankcrop is a niche tool that can auto-crop images that have unnecessary extra transparent space as well as convert sprites into different colour schemes, according to a specific colour scheme text file.
-
 ## [Slender: Insanity](https://github.com/spacebanana420/slender-insanity)
 * Type: videogame
 * Interface: graphical
@@ -68,7 +58,18 @@ Blankcrop is a niche tool that can auto-crop images that have unnecessary extra 
 "Slender: Insanity" is my videogame made on the Unity engine.
 It's a Slenderman scary/horror game that was originally made in 2016 and released in 2017 and I re-made it almost entirely from scratch (and programmed from scratch) by late 2025.
 
+## [Blankcrop](https://github.com/spacebanana420/blankcrop)
+* Type: portrait/sprite automation
+* Interface: CLI
+* Language: Java
+* Platform: Any
+
+Blankcrop is a niche tool that can auto-crop images that have unnecessary extra transparent space as well as convert sprites into different colour schemes, according to a specific colour scheme text file.
+It was made to automate specific workflows I have with portraits and sprites, so it's not very documented for other people to use.
+
 # Other Projects
+
+These projects are unmaintained or mostly unmaintained nowadays and I don't use them as much, but they were important to me back when I was working on them.
 
 ## [FFscala](https://github.com/spacebanana420/ffscala)
 * Type: library
