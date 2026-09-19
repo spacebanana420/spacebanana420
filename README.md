@@ -1,7 +1,6 @@
-## Hello, I am the Banana
 I am Space Banana. I love computer systems, image art and gardening. UNIX-like systems are the best.
 
-I treat my GitHub account as my main account, you can find pretty much everything here from my programs to texts to artworks.
+I treat my GitHub account as my main account and a sort of archive/gallery as well, you can find pretty much everything here.
 
 ## Links
 * [**About Me**](md/about.md)

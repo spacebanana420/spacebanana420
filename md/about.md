@@ -1,8 +1,7 @@
 # About Me
 I am Space Banana, a master slacker who loves to tinker with tools and systems.
 
-I am a reserved person but I am not particularly shy. I spend most of my personal time into my hobbies, with an increasing drive for toy photography.
-I like tinkering with computers, programming and automating but I also deeply enjoy creating digital image artworks.
+I am a reserved person but I am not particularly shy. I spend most of my personal time into my hobbies.
 
 <p align="center">
   <img src="../img/Moriya Shrine.webp" width="300" />
@@ -10,7 +9,7 @@ I like tinkering with computers, programming and automating but I also deeply en
 
 
 ## Hobbies
-* Image art (image manipulation, photography, 3D image)
+* Digital image art (image manipulation, photography, 3D image render)
 * Programming
 * Tinkering, setting up and administering UNIX-like operating systems
 * Gardening
@@ -21,24 +20,23 @@ I like tinkering with computers, programming and automating but I also deeply en
 
 ## Likes
 * Touhou Project
-* Ghost-type Pokémon like Mismagius and Spiritomb
+* Trickcal
+* Halloween
 * Anime and manga, particularly *Nichijou*
-* Plushies and articulated toys (great for photography and comfort)
-* Bicycles, trains and other rail transport
+* Bicycles, trains and anything else that runs on rails
 * Yuuka-sama
-* Trees, fog and thunderstorms
-* Birds, frogs, bugs and other animals
+* Fog
+* Animals and nature
 * Tiramisu, sparkling water, pizza and [francesinha](https://en.wikipedia.org/wiki/Francesinha)
 
 ## Dislikes
 * Mosquito
 
 ## Image workflow
-* GIMP for 2D image manipulation (previously Krita too)
+* GIMP or Krita for 2D images
 * Blender and Garry's Mod for 3D images
 * FFmpeg and Imagemagick for encoding and processing media
-* Darktable for photo post-production
-* Nikon D3500 is my current camera
+* Darktable for photo post-production (with Nikon D3500 as my camera)
 
 I make image artworks with characters I like. I usually use plushies, nendoroids, 2D portraits/sprites and 3D models to make my stuff.
 
