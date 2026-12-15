@@ -1,7 +1,5 @@
 # About Me
-I am Space Banana, a master slacker who loves to tinker with tools and systems.
-
-I am a reserved person but I am not particularly shy. I spend most of my personal time into my hobbies.
+I am Space Banana, someone who loves to tinker with tools and technical systems. I spend most of my personal time on my hobbies.
 
 <p align="center">
   <img src="../img/Moriya Shrine.webp" width="300" />
@@ -9,34 +7,30 @@ I am a reserved person but I am not particularly shy. I spend most of my persona
 
 
 ## Hobbies
-* Digital image art (image manipulation, photography, 3D image render)
-* Programming
-* Tinkering, setting up and administering UNIX-like operating systems
+* Digital image art (image manipulation, photography, 3D images)
+* Programming and tinkering with UNIX-like operating systems
 * Gardening
-* Cycling
+* Cycling and tinkering with bicycles
 * Occasional writing
 * Playing videogames
 * Slacking off
 
 ## Likes
-* Touhou Project
-* Trickcal
+* Touhou Project, Trickcal, UTAU and similar
 * Halloween
-* Anime and manga, particularly *Nichijou*
-* Bicycles, trains and anything else that runs on rails
-* Yuuka-sama
+* Computers, bicycles and trains.
 * Fog
-* Animals and nature
+* Shower thoughts outside the shower
 * Tiramisu, sparkling water, pizza and [francesinha](https://en.wikipedia.org/wiki/Francesinha)
 
 ## Dislikes
 * Mosquito
 
 ## Image workflow
-* GIMP or Krita for 2D images
+* GIMP or Krita for 2D image manipulation
 * Blender and Garry's Mod for 3D images
 * FFmpeg and Imagemagick for encoding and processing media
-* Darktable for photo post-production (with Nikon D3500 as my camera)
+* Darktable for photo processing (with Nikon D3500 as my camera)
 
 I make image artworks with characters I like. I usually use plushies, nendoroids, 2D portraits/sprites and 3D models to make my stuff.
 
@@ -44,8 +38,7 @@ I make image artworks with characters I like. I usually use plushies, nendoroids
 * [Image Artwork Overview](image.md)
 
 ## Programming workflow
-* Emacs, Helix and Micro for programming and file editing
-* Whatever is currently my file manager and terminal
+* Emacs, Helix and Micro for programming
 
 I usually make command-line programs that satisfy my needs. I use Java all the time, though I am considering switching to Go one day for its simplicity and efficiency.
 
@@ -55,6 +48,3 @@ I enjoy software minimalism both as a user and as a developer, and often prefer 
 
 ## Operating systems
 I really like UNIX-like systems. I use Linux systems on my machines, usually just Artix Linux or Devuan.
-UNIX operating system design is visionary and revolutionary, an architecture that gives the user efficiency, power and freedom in incredible ways never seen anywhere else.
-
-BSD family systems interest me but I prefer the Linux kernel for better hardware support, some pseudo-files and Linux-native games.
