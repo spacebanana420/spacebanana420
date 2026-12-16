@@ -1,5 +1,5 @@
 # About Me
-I am Space Banana, someone who loves to tinker with tools and technical systems. I spend most of my personal time on my hobbies.
+I am Space Banana, someone who likes to tinker with tools and technical systems.
 
 <p align="center">
   <img src="../img/Moriya Shrine.webp" width="300" />
@@ -18,7 +18,7 @@ I am Space Banana, someone who loves to tinker with tools and technical systems.
 ## Likes
 * Touhou Project, Trickcal, UTAU and similar
 * Halloween
-* Computers, bicycles and trains.
+* Computers, bicycles and trains
 * Fog
 * Shower thoughts outside the shower
 * Tiramisu, sparkling water, pizza and [francesinha](https://en.wikipedia.org/wiki/Francesinha)
@@ -31,8 +31,6 @@ I am Space Banana, someone who loves to tinker with tools and technical systems.
 * Blender and Garry's Mod for 3D images
 * FFmpeg and Imagemagick for encoding and processing media
 * Darktable for photo processing (with Nikon D3500 as my camera)
-
-I make image artworks with characters I like. I usually use plushies, nendoroids, 2D portraits/sprites and 3D models to make my stuff.
 
 * [Image Artwork Gallery](https://github.com/spacebanana420/image-gallery/blob/main/README.md)
 * [Image Artwork Overview](image.md)
