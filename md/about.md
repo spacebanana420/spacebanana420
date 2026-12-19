@@ -32,8 +32,9 @@ I am Space Banana, someone who likes to tinker with tools and technical systems.
 * FFmpeg and Imagemagick for encoding and processing media
 * Darktable for photo processing (with Nikon D3500 as my camera)
 
-* [Image Artwork Gallery](https://github.com/spacebanana420/image-gallery/blob/main/README.md)
-* [Image Artwork Overview](image.md)
+[Image Artwork Gallery](https://github.com/spacebanana420/image-gallery/blob/main/README.md)
+
+[Image Artwork Overview](image.md)
 
 ## Programming workflow
 * Emacs, Helix and Micro for programming
@@ -42,7 +43,7 @@ I usually make command-line programs that satisfy my needs. I use Java all the t
 
 I enjoy software minimalism both as a user and as a developer, and often prefer to make and use CLI and TUI tools as well as lightweight GUI tools.
  
-* [Programming Overview](programming.md)
+[Programming Overview](programming.md)
 
 ## Operating systems
 I really like UNIX-like systems. I use Linux systems on my machines, usually just Artix Linux or Devuan.
