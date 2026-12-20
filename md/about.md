@@ -44,6 +44,3 @@ I usually make command-line programs that satisfy my needs. I use Java all the t
 I enjoy software minimalism both as a user and as a developer, and often prefer to make and use CLI and TUI tools as well as lightweight GUI tools.
  
 [Programming Overview](programming.md)
-
-## Operating systems
-I really like UNIX-like systems. I use Linux systems on my machines, usually just Artix Linux or Devuan.
