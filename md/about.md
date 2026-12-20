@@ -25,22 +25,3 @@ I am Space Banana, someone who likes to tinker with tools and technical systems.
 
 ## Dislikes
 * Mosquito
-
-## Image workflow
-* GIMP or Krita for 2D image manipulation
-* Blender and Garry's Mod for 3D images
-* FFmpeg and Imagemagick for encoding and processing media
-* Darktable for photo processing (with Nikon D3500 as my camera)
-
-[Image Artwork Gallery](https://github.com/spacebanana420/image-gallery/blob/main/README.md)
-
-[Image Artwork Overview](image.md)
-
-## Programming workflow
-* Emacs, Helix and Micro for programming
-
-I usually make command-line programs that satisfy my needs. I use Java all the time, though I am considering switching to Go one day for its simplicity and efficiency.
-
-I enjoy software minimalism both as a user and as a developer, and often prefer to make and use CLI and TUI tools as well as lightweight GUI tools.
- 
-[Programming Overview](programming.md)
